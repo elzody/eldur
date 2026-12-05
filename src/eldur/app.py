@@ -1,9 +1,9 @@
-from gi.repository import Gio, GLib, Gtk
+from gi.repository import Adw, Gio, GLib
 
 from eldur.widgets import MainWindow
 
 
-class Eldur(Gtk.Application):
+class Eldur(Adw.Application):
     def __init__(self):
         super().__init__(application_id="dev.elzody.Eldur")
         GLib.set_application_name("Eldur")
