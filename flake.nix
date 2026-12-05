@@ -17,6 +17,7 @@
           pkgs.gobject-introspection
           pkgs.cairo
           pkgs.pkg-config
+          pkgs.libadwaita
         ];
 
         # Keep uv from downloading its own CPython: that interpreter runs
