@@ -1,19 +1,17 @@
-from gi.repository import Gtk
+from gi.repository import Adw
 
 from eldur.widgets.header_bar import HeaderBar
 
 
-class MainWindow(Gtk.ApplicationWindow):
+class MainWindow(Adw.ApplicationWindow):
     def __init__(self, application):
         super().__init__()
 
         self.set_application(application)
         self.set_title("Eldur")
-        self.set_titlebar(HeaderBar())
         self.set_default_size(500, 600)
 
-        temp = Gtk.Label()
-        temp.set_text("Content")
-        temp.set_vexpand(True)
+        view = Adw.ToolbarView()
+        view.add_top_bar(HeaderBar())
 
-        self.set_child(temp)
+        self.set_content(view)
