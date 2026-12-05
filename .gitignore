@@ -3,3 +3,7 @@
 __pycache__/
 
 gschemas.compiled
+
+# Ignore any temp files created by editors
+# that end with ~
+*~
